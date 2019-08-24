@@ -1,1 +1,1 @@
-Welcome to the UserDocumentation wiki!
+Welcome to the Kraken ID wiki!
