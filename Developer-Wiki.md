@@ -1,0 +1,1 @@
+<A href="https://github.com/kraken-id/2FA/wiki">Link to the Developers wiki regarding the 2FA/OpenID service</a>
